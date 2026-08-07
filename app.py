@@ -94,6 +94,10 @@ PERSONAS = {
 st.set_page_config(page_title="📚 RAG Chatbot", page_icon="📚")
 st.title("📚 Document Q&A Chatbot")
 
+# Initialize the chat history session state
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
 with st.sidebar:
     st.header("⚙️ Settings")
     st.subheader("🔧 Chunking Parameters")
@@ -189,10 +193,6 @@ with st.sidebar:
     if st.button("🗑️ Clear Conversation"):
         st.session_state.messages = []
         st.rerun()
-
-# Initialize the chat history session state
-if "messages" not in st.session_state:
-    st.session_state.messages = []
 
 # Display previous chat messages from history
 for message in st.session_state.messages:
