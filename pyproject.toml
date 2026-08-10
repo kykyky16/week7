@@ -8,7 +8,7 @@ dependencies = [
     "langchain-community>=0.4.2",
     "langchain-openai>=1.4.2",
     "openai>=2.53.0",
-    "streamlit>=1.60.0",
+    "streamlit>=1.61.1",
 ]
 
 [tool.uv]
